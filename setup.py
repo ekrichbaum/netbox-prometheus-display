@@ -9,7 +9,7 @@ setup(
     author_email="eric@telic.us",
     description="Netbox Plugin to show Prometheus device state in Netbox.",
     url="https://github.com/",
-    license="New BSD",
+    license="GNU GENERAL PUBLIC LICENSE",
     install_requires=[],
     packages=find_packages(),
     include_package_data=True,
