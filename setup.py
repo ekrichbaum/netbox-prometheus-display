@@ -1,0 +1,16 @@
+from setuptools import find_packages, setup
+
+from netbox_prometheus_display.version import VERSION
+
+setup(
+    name="netbox-prometheus-display",
+    version=VERSION,
+    author="Eric Krichbaum",
+    author_email="eric@telic.us",
+    description="Netbox Plugin to show Prometheus device state in Netbox.",
+    url="https://github.com/",
+    license="New BSD",
+    install_requires=[],
+    packages=find_packages(),
+    include_package_data=True,
+)
