@@ -1,13 +1,11 @@
 try:
-    from extras.plugins import PluginConfig
+    from netbox.plugins import PluginConfig
 except ImportError:
     # Dummy so install of wheel works without Netbox.
     class PluginConfig:
         pass
 
-
 from .version import VERSION
-
 
 class NetboxPrometheusDisplayConfig(PluginConfig):
     """
@@ -43,6 +41,5 @@ class NetboxPrometheusDisplayConfig(PluginConfig):
 
     # Caching config
     caching_config = {}
-
 
 config = NetboxPrometheusDisplayConfig  # pylint: disable=invalid-name
