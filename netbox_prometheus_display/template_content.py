@@ -1,9 +1,8 @@
 import re
 
-from extras.plugins import PluginTemplateExtension  # pylint: disable=import-error
+from netbox.plugins import PluginTemplateExtension  # pylint: disable=import-error
 
 from . import promstatus
-
 
 class PrometheusDisplayStatus(PluginTemplateExtension):
     def __init__(self, context):
@@ -58,7 +57,6 @@ class PrometheusStatusDevice(PrometheusDisplayStatus):
 
 class PrometheusStatusVM(PrometheusDisplayStatus):
     model = "virtualization.virtualmachine"
-
 
 template_extensions = [  # pylint: disable=invalid-name
     PrometheusStatusDevice,
