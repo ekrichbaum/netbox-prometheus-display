@@ -52,11 +52,11 @@ class PrometheusDisplayStatus(PluginTemplateExtension):
 
 
 class PrometheusStatusDevice(PrometheusDisplayStatus):
-    model = "dcim.device"
+    models = ("dcim.device", )
 
 
 class PrometheusStatusVM(PrometheusDisplayStatus):
-    model = "virtualization.virtualmachine"
+    models = ("virtualization.virtualmachine", )
 
 template_extensions = [  # pylint: disable=invalid-name
     PrometheusStatusDevice,
