@@ -11,6 +11,6 @@ setup(
     url="https://github.com/",
     license="GNU GENERAL PUBLIC LICENSE",
     install_requires=[],
-    packages=find_packages(),
+    packages=find_packages(include=["netbox_prometheus_display", "netbox_prometheus_display.*"]),
     include_package_data=True,
 )
